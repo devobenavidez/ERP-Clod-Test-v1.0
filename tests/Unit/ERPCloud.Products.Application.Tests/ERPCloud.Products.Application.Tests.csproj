@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>Celuweb.ERPCloud.Products.Application.Tests</RootNamespace>
+    <AssemblyName>ERPCloud.Products.Application.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Los paquetes de testing se incluyen automÃ¡ticamente desde Directory.Build.props -->
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\Modules\Products\ERPCloud.Products.Application\ERPCloud.Products.Application.csproj" />
+  </ItemGroup>
+
+</Project>

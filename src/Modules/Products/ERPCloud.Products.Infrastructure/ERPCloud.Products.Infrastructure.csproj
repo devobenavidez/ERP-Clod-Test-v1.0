@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Celuweb.ERPCloud.Products.Infrastructure</RootNamespace>
+    <AssemblyName>ERPCloud.Products.Infrastructure</AssemblyName>
+  </PropertyGroup>
+    <ItemGroup>
+    <!-- Los paquetes de EF Core y Dapper se incluyen automÃ¡ticamente desde Directory.Build.props -->
+  </ItemGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\ERPCloud.Products.Domain\ERPCloud.Products.Domain.csproj" />
+    <ProjectReference Include="..\ERPCloud.Products.Application\ERPCloud.Products.Application.csproj" />
+    <ProjectReference Include="..\..\..\ERPCloud.SharedKernel\ERPCloud.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

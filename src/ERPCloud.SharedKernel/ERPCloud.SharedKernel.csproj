@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Celuweb.ERPCloud.SharedKernel</RootNamespace>
+    <AssemblyName>ERPCloud.SharedKernel</AssemblyName>
+  </PropertyGroup>
+  <!-- All packages are now centralized in Directory.Build.props -->
+
+</Project>

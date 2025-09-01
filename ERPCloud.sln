@@ -1,0 +1,80 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{47EF2579-C966-48E9-A416-5009B50FD5C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Api", "src\ERPCloud.Api\ERPCloud.Api.csproj", "{75540CE4-E3C7-4301-A64B-F5EF1801CD4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.SharedKernel", "src\ERPCloud.SharedKernel\ERPCloud.SharedKernel.csproj", "{EE131FCE-1592-4A27-B67E-980E04B8F0C8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{9BB6F820-0983-4FE3-94A1-718E632FC517}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Products", "Products", "{4527AD64-8CA1-47C4-B79F-1160B9E290C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Products.Api", "src\Modules\Products\ERPCloud.Products.Api\ERPCloud.Products.Api.csproj", "{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Products.Application", "src\Modules\Products\ERPCloud.Products.Application\ERPCloud.Products.Application.csproj", "{65319055-A3D7-4D45-AD26-09ADD12BADBF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Products.Domain", "src\Modules\Products\ERPCloud.Products.Domain\ERPCloud.Products.Domain.csproj", "{E801F664-0E23-4EBD-9B78-E154C025A172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Products.Infrastructure", "src\Modules\Products\ERPCloud.Products.Infrastructure\ERPCloud.Products.Infrastructure.csproj", "{22554AAE-8560-4867-ADCD-0DFAD55107DC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9B246F0D-79CA-4975-8BDB-E09385E366FC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Unit", "Unit", "{94C8AA56-BDA2-48FA-BCD4-86EB47D4177B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERPCloud.Products.Application.Tests", "tests\Unit\ERPCloud.Products.Application.Tests\ERPCloud.Products.Application.Tests.csproj", "{C01B3D5D-A95F-4F71-8BB3-FB83476433A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75540CE4-E3C7-4301-A64B-F5EF1801CD4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75540CE4-E3C7-4301-A64B-F5EF1801CD4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75540CE4-E3C7-4301-A64B-F5EF1801CD4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75540CE4-E3C7-4301-A64B-F5EF1801CD4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE131FCE-1592-4A27-B67E-980E04B8F0C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE131FCE-1592-4A27-B67E-980E04B8F0C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE131FCE-1592-4A27-B67E-980E04B8F0C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE131FCE-1592-4A27-B67E-980E04B8F0C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65319055-A3D7-4D45-AD26-09ADD12BADBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65319055-A3D7-4D45-AD26-09ADD12BADBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65319055-A3D7-4D45-AD26-09ADD12BADBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65319055-A3D7-4D45-AD26-09ADD12BADBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E801F664-0E23-4EBD-9B78-E154C025A172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E801F664-0E23-4EBD-9B78-E154C025A172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E801F664-0E23-4EBD-9B78-E154C025A172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E801F664-0E23-4EBD-9B78-E154C025A172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{22554AAE-8560-4867-ADCD-0DFAD55107DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22554AAE-8560-4867-ADCD-0DFAD55107DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22554AAE-8560-4867-ADCD-0DFAD55107DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22554AAE-8560-4867-ADCD-0DFAD55107DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C01B3D5D-A95F-4F71-8BB3-FB83476433A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C01B3D5D-A95F-4F71-8BB3-FB83476433A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C01B3D5D-A95F-4F71-8BB3-FB83476433A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C01B3D5D-A95F-4F71-8BB3-FB83476433A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{75540CE4-E3C7-4301-A64B-F5EF1801CD4B} = {47EF2579-C966-48E9-A416-5009B50FD5C3}
+		{EE131FCE-1592-4A27-B67E-980E04B8F0C8} = {47EF2579-C966-48E9-A416-5009B50FD5C3}
+		{9BB6F820-0983-4FE3-94A1-718E632FC517} = {47EF2579-C966-48E9-A416-5009B50FD5C3}
+		{4527AD64-8CA1-47C4-B79F-1160B9E290C7} = {9BB6F820-0983-4FE3-94A1-718E632FC517}
+		{1A71A67A-FD54-4DF1-B4F6-7C203A9B758D} = {4527AD64-8CA1-47C4-B79F-1160B9E290C7}
+		{65319055-A3D7-4D45-AD26-09ADD12BADBF} = {4527AD64-8CA1-47C4-B79F-1160B9E290C7}
+		{E801F664-0E23-4EBD-9B78-E154C025A172} = {4527AD64-8CA1-47C4-B79F-1160B9E290C7}
+		{22554AAE-8560-4867-ADCD-0DFAD55107DC} = {4527AD64-8CA1-47C4-B79F-1160B9E290C7}
+		{94C8AA56-BDA2-48FA-BCD4-86EB47D4177B} = {9B246F0D-79CA-4975-8BDB-E09385E366FC}
+		{C01B3D5D-A95F-4F71-8BB3-FB83476433A6} = {94C8AA56-BDA2-48FA-BCD4-86EB47D4177B}
+	EndGlobalSection
+EndGlobal
